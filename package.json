@@ -1,0 +1,16 @@
+{
+  "name": "nodejs_revision",
+  "version": "1.0.0",
+  "description": "It is asynchronouly event driven JS runtime i.e. it allows JS to escape from the cage where it only runs on the brower and now being able to run on your own system  ,making creative applications and hosting and running your server locally.",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "inquirer": "^12.10.0",
+    "qr-image": "^3.2.0"
+  }
+}
